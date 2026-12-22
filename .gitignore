@@ -1,1 +1,6 @@
 .claude/
+.venv/
+
+# created images for visualization
+graph.png
+graph.svg
